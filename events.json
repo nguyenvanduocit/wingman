@@ -1,0 +1,26 @@
+[
+  {
+    "id": "baa3fd16-8edb-4d21-bdb2-667c3c1d5cc8",
+    "description": "The user suddenly felt strong affection for a coworker.",
+    "date": "2025-11-28T00:00:00",
+    "category": "feeling",
+    "sentiment": "positive",
+    "createdAt": "2025-11-27T17:34:39.299Z"
+  },
+  {
+    "id": "e195ba85-bc51-4cf6-ae99-e1025d7bd209",
+    "description": "Crush got upset after being taken to a movie she found childish and boring",
+    "date": "2025-11-28",
+    "category": "conflict",
+    "sentiment": "negative",
+    "createdAt": "2025-11-27T19:12:13.180Z"
+  },
+  {
+    "id": "d1047582-b9ec-4c5e-9e72-957aebda8ca8",
+    "description": "She told the user she loves him.",
+    "date": "2025-11-27",
+    "category": "interaction",
+    "sentiment": "positive",
+    "createdAt": "2025-11-27T19:21:03.302Z"
+  }
+]
